@@ -26,3 +26,5 @@
    TODO
 
  - Kas tulete kokku laupäeviti, et arendada või teeb igaüks oma kodus?
+
+   TODO
