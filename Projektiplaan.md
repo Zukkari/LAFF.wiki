@@ -20,7 +20,7 @@
 
  - **Kes on projekti juht? Või eksperimenteerite ilma juhita?**
 
-   Edgar Pašenkov on meie projekti juht. Keegi peab jälgima, et projekti liikmed teevad töötad ja ka seda, et keegi pole oma asjadega hätta jäänud. 
+   Edgar Pašenkov on meie projekti juht. Keegi peab jälgima, et projekti liikmed teevad tööd ja ka seda, et keegi pole oma asjadega hätta jäänud. 
 
  - **Palju aega keegi saab panustada projekti? Kas kellegil on alguse poole rohkem aega ja lõpu poole vähem?**
 
