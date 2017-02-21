@@ -16,7 +16,6 @@
  - **Kes tegeleb millega meeskonnas?  Kas keegi pühendub rohkem välimusele ja keegi teine loogikale? Või tehakse kõike võrdselt?**
 
    Kuna aine sisu on õppida veebirakenduste loomist, siis otsustasime, et teeme kõike võrdselt. Kõik peavad oskama nii backend'i kui ka frontend'i. Seega iga etappi jaoks üritame valida võtteid erinevatest valdkondadest, et saaks võimalikult palju asju selgeks. Aga üritame ikkagi asju koos lahendada, kui keegi ei saa oma osaga hakkama.
-
 Eelistused tiimis: Mari-Liis ja Edgar - kujunduslik pool, Stanislav - loogika 
 
 
