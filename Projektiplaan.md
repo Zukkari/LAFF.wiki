@@ -1,4 +1,4 @@
-- ##**Milliseid tehnoloogiaid ja kodeerimiskeeli on rühm otsustanud kasutada?**
+- **Milliseid tehnoloogiaid ja kodeerimiskeeli on rühm otsustanud kasutada?**
 
  CodeIgniter-i raamistik:
  - PHP
@@ -8,7 +8,7 @@
  Andmebaasiga suhtlemiseks:
  - MySQL või PDO
 
-- **Meeskonna ja rolli kirjeldus:**
+- ##**Meeskonna ja rolli kirjeldus:**
  - **Kuidas te näete et teie meeskonnas rollid jagunevad? Kuidas jaotate ülesandeid?**
  
    Üldiselt tahaks mingi etappi jaoks valida võtted, mida peab selle etappi jooksul valmis saama. Iga liige valib   endale mingi võtte ja tegeleb sellega. Kui ta ei saa millegagi hakkama, siis üritame probleemi koos lahendada. Etappi lõppus vaatame tehtud võtted üle ja proovime nende lahendusest aru saada, kuna peaksime kõik aru saama kuidas nad töötavad.
