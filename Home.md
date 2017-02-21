@@ -10,21 +10,8 @@ LAFF on veebirakendus, mis luuakse osana ainest "Veebirakenduste loomine". LAFF 
 
 ***
 
-**Planeeritud funktsionaalsus:**
+## Etapp üks:
 
-* On võimalik üles panna kuulutuse kaotatud ese otsimise kohta ja leitud eseme kohta
-* Kuulutuses on võimalik lisada pilte kaotatud asjade kohta
-* Kuulutusel on kindlad tagid, mis aitavad kuulutust vajaduse korral üles leida
-* Kuulutuste otsimiseks on realiseeritud otsing tagide järgi
-* Selleks, et kuulutust üles panna on vaja sisse logida
-* Kuulutusi/kuulutuste üleslaadijaid võib hinnata (Like nupp või 5 tärni süsteem)
-
-**Lisafunktsionaalsus:**
-* Facebooki jagamise süsteem
-* ID-kaardiga autentimine
-
-
-***
-
-**Tehnilised vahendid**
-* 404 Sorry
+* Koodirepositooriumi üles seadmine
+* [Prototüüp](https://github.com/Volcania/LAFF/wiki/Protot%C3%BC%C3%BCp)
+* [Projektiplaan](https://github.com/Volcania/LAFF/wiki/Projektiplaan)
