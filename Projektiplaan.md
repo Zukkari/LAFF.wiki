@@ -1,4 +1,4 @@
-- **Milliseid tehnoloogiaid ja kodeerimiskeeli on rühm otsustanud kasutada?**
+- ##**Milliseid tehnoloogiaid ja kodeerimiskeeli on rühm otsustanud kasutada?**
 
  CodeIgniter-i raamistik:
  - PHP
@@ -15,16 +15,19 @@
 
  - **Kes tegeleb millega meeskonnas?  Kas keegi pühendub rohkem välimusele ja keegi teine loogikale? Või tehakse kõike võrdselt?**
 
-   TODO
+   Kuna aine sisu on õppida veebirakenduste loomist, siis otsustasime, et teeme kõike võrdselt. Kõik peavad oskama nii backend-i kui ka frontend-i. Seega iga etappi jaoks üritame valida võtteid erinevatest valdkondadest, et saaks võimalikult palju asju selgeks. Aga üritame ikkagi asju koos lahendada, kui keegi ei saa oma osaga hakkama.
+
 
  - **Kes on projekti juht? Või eksperimenteerite ilma juhita?**
 
-   TODO
+   Edgar Pašenkov on meie projekti juht. Keegi peab jälgima, et projekti liikmed teevad töötad ja ka seda, et keegi pole oma asjadega hätta jäänud. 
 
  - **Palju aega keegi saab panustada projekti? Kas kellegil on alguse poole rohkem aega ja lõpu poole vähem?**
 
-   TODO
+   Oluline on see, et valitud võtted saaksid õigeks ajaks valmis. Kui palju igaüks aega panustab ei ole eriti tähtis, kuna inimesed saavad teha asju nii nagu neil mugav on. Keegi suudab kiiremini oma asjad valmis saada, kellegil läheb rohkem aega.
 
  - **Kas tulete kokku laupäeviti, et arendada või teeb igaüks oma kodus?**
 
-   TODO
+   Enamasti tehakse suuremat osa kodudes eraldi, kommunikatsiooniks kasutatakse Discordi abi, peale selle võimaluse korral igal nädalal same füüsiliselt pärast kooli kokku.
+
+- ##**Ajakava**:
