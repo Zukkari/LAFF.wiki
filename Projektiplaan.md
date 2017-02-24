@@ -91,6 +91,7 @@ Tiim üritab arvestada iga liikme vajadustega, sest mõned on töö, mõni elab 
      - [Pangalingi kasutamine (3p)](https://courses.cs.ut.ee/2017/vl/spring/Main/PangalingiKasutamine)
      - [Autentimine (ID-kaart) (6p)](https://courses.cs.ut.ee/2017/vl/spring/Main/Autentimine)
      - [AJAX viited (1p)](https://courses.cs.ut.ee/2017/vl/spring/Main/AJAX)
+     - XML-põhiste keelte kooskasutus (HTML laiendamine teiste keeltega kasutades nimeruume elementide, töötlusjuhiste ja atribuutide eristamiseks) (3p)
      - Funktsionaalsus (1p)
 
 
