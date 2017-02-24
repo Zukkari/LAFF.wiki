@@ -56,6 +56,7 @@ Tiim üritab arvestada iga liikme vajadustega, sest mõned on töö, mõni elab 
      - [Rakenduse ülesseadmine testkeskkonda (6p)](https://courses.cs.ut.ee/2017/vl/spring/Main/Testkeskkond)
      - Mitmekeelne kasutajaliides (3p)
      - Funktsionaalsus (1p)
+     - [Võrguühenduseta kasutatav vähemalt osa funktsionaalsust (3p)](https://courses.cs.ut.ee/2017/vl/spring/Main/Offline)
 
  - ###**Etapp 3**
     - [(X)HTML kehtivus (2p)](https://courses.cs.ut.ee/2017/vl/spring/Main/Kehtivus)
@@ -127,7 +128,4 @@ Tiim üritab arvestada iga liikme vajadustega, sest mõned on töö, mõni elab 
     - Aknasuuruste tugi (1p)
     - [Vastavus WCAG 2.0 standardile (Tase AA) (1p)](http://www.w3.org/TR/WCAG20/)
     - Heade praktikate järgimine (3p)
-
-    ####**Võtted:**
-    - 
 
