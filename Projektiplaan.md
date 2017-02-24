@@ -32,4 +32,67 @@ Tiim üritab arvestada iga liikme vajadustega, sest mõned on töö, mõni elab 
 
    Enamasti tehakse suuremat osa kodudes eraldi, kommunikatsiooniks kasutatakse Discordi abi. Peale selle (võimaluse korral) igal nädalal saame mõnel päeval pärast ülikooli kokku ja arutame probleeme ning lahendusi.
 
-- ##**Ajakava**:
+ - ##**Ajakava**:
+
+ - ###**Etapp 1**
+    - [Projektiplaan (6p)](https://courses.cs.ut.ee/2017/vl/spring/Main/Projektiplaan)
+    - [Prototüüp (3p)](https://courses.cs.ut.ee/2017/vl/spring/Main/Protot%c3%bc%c3%bcp)
+    - [Rakenduse koodirepositooriumi üles seadmine (1p)](https://courses.cs.ut.ee/2017/vl/spring/Main/Koodirepositoorium)
+
+ - ###**Etapp 2**
+    - [(X)HTML kehtivus (2p)](https://courses.cs.ut.ee/2017/vl/spring/Main/Kehtivus)
+    - Kujundus, sisu ja loogika on eraldatud (CSS, HTML, Javascript, server-side code, andmebaas) (2p)
+    - [CSS kehtivus (2p)](https://courses.cs.ut.ee/2017/vl/spring/Main/Kehtivus)
+    - Veebilehitsejate tugi (1p)
+    - Aknasuuruste tugi (1p)
+    - [Vastavus WCAG 2.0 standardile (Tase AA) (1p)](http://www.w3.org/TR/WCAG20/)
+    - Heade praktikate järgimine (3p)
+
+ - ###**Etapp 3**
+    - [(X)HTML kehtivus (2p)](https://courses.cs.ut.ee/2017/vl/spring/Main/Kehtivus)
+    - Kujundus, sisu ja loogika on eraldatud (CSS, HTML, Javascript, server-side code, andmebaas) (2p)
+    - [CSS kehtivus (2p)](https://courses.cs.ut.ee/2017/vl/spring/Main/Kehtivus)
+    - Veebilehitsejate tugi (1p)
+    - Aknasuuruste tugi (1p)
+    - [Vastavus WCAG 2.0 standardile (Tase AA) (1p)](http://www.w3.org/TR/WCAG20/)
+    - Heade praktikate järgimine (3p)
+
+ - ###**Etapp 4**
+    - [(X)HTML kehtivus (2p)](https://courses.cs.ut.ee/2017/vl/spring/Main/Kehtivus)
+    - Kujundus, sisu ja loogika on eraldatud (CSS, HTML, Javascript, server-side code, andmebaas) (2p)
+    - [CSS kehtivus (2p)](https://courses.cs.ut.ee/2017/vl/spring/Main/Kehtivus)
+    - Veebilehitsejate tugi (1p)
+    - Aknasuuruste tugi (1p)
+    - [Vastavus WCAG 2.0 standardile (Tase AA) (1p)](http://www.w3.org/TR/WCAG20/)
+    - Heade praktikate järgimine (3p)
+
+
+ - ###**Etapp 5**
+    - [(X)HTML kehtivus (2p)](https://courses.cs.ut.ee/2017/vl/spring/Main/Kehtivus)
+    - Kujundus, sisu ja loogika on eraldatud (CSS, HTML, Javascript, server-side code, andmebaas) (2p)
+    - [CSS kehtivus (2p)](https://courses.cs.ut.ee/2017/vl/spring/Main/Kehtivus)
+    - Veebilehitsejate tugi (1p)
+    - Aknasuuruste tugi (1p)
+    - [Vastavus WCAG 2.0 standardile (Tase AA) (1p)](http://www.w3.org/TR/WCAG20/)
+    - Heade praktikate järgimine (3p)
+
+
+ - ###**Etapp 6**
+    - [(X)HTML kehtivus (2p)](https://courses.cs.ut.ee/2017/vl/spring/Main/Kehtivus)
+    - Kujundus, sisu ja loogika on eraldatud (CSS, HTML, Javascript, server-side code, andmebaas) (2p)
+    - [CSS kehtivus (2p)](https://courses.cs.ut.ee/2017/vl/spring/Main/Kehtivus)
+    - Veebilehitsejate tugi (1p)
+    - Aknasuuruste tugi (1p)
+    - [Vastavus WCAG 2.0 standardile (Tase AA) (1p)](http://www.w3.org/TR/WCAG20/)
+    - Heade praktikate järgimine (3p)
+
+
+ - ###**Etapp 7**
+    - [(X)HTML kehtivus (2p)](https://courses.cs.ut.ee/2017/vl/spring/Main/Kehtivus)
+    - Kujundus, sisu ja loogika on eraldatud (CSS, HTML, Javascript, server-side code, andmebaas) (2p)
+    - [CSS kehtivus (2p)](https://courses.cs.ut.ee/2017/vl/spring/Main/Kehtivus)
+    - Veebilehitsejate tugi (1p)
+    - Aknasuuruste tugi (1p)
+    - [Vastavus WCAG 2.0 standardile (Tase AA) (1p)](http://www.w3.org/TR/WCAG20/)
+    - Heade praktikate järgimine (3p)
+
