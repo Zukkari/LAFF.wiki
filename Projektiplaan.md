@@ -32,3 +32,4 @@ Tiim üritab arvestada iga liikme vajadustega, sest mõned on töö, mõni elab 
 
    Enamasti tehakse suuremat osa kodudes eraldi, kommunikatsiooniks kasutatakse Discordi abi. Peale selle (võimaluse korral) igal nädalal saame mõnel päeval pärast ülikooli kokku ja arutame probleeme ning lahendusi.
 
+##Projekti planeeritava ajakavaga saab tutvuda [siin](https://github.com/Volcania/LAFF/wiki/Ajakava)
