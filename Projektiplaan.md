@@ -48,6 +48,15 @@ Tiim üritab arvestada iga liikme vajadustega, sest mõned on töö, mõni elab 
     - [Vastavus WCAG 2.0 standardile (Tase AA) (1p)](http://www.w3.org/TR/WCAG20/)
     - Heade praktikate järgimine (3p)
 
+    ####**Võtted:**
+     - [Andmete salvestamine andmebaasi (1p)](https://courses.cs.ut.ee/2017/vl/spring/Main/Andmebaas)
+     - [Andmebaasi andmete esitamine (1p)](https://courses.cs.ut.ee/2017/vl/spring/Main/Andmebaas)
+     - [Agregeeritud andmete esitamine (1p)](https://courses.cs.ut.ee/2017/vl/spring/Main/Andmebaas)
+     - [CDN failide test (1p)](https://courses.cs.ut.ee/2017/vl/spring/Main/CDN)
+     - [Andmete surumine (3p)](https://courses.cs.ut.ee/2017/vl/spring/Main/AndmeteSurumine)
+     - [Autentimine (3p)](https://courses.cs.ut.ee/2017/vl/spring/Main/Autentimine)
+     - Mitmekeelne kasutajaliides (3p)
+
  - ###**Etapp 3**
     - [(X)HTML kehtivus (2p)](https://courses.cs.ut.ee/2017/vl/spring/Main/Kehtivus)
     - Kujundus, sisu ja loogika on eraldatud (CSS, HTML, Javascript, server-side code, andmebaas) (2p)
@@ -56,6 +65,9 @@ Tiim üritab arvestada iga liikme vajadustega, sest mõned on töö, mõni elab 
     - Aknasuuruste tugi (1p)
     - [Vastavus WCAG 2.0 standardile (Tase AA) (1p)](http://www.w3.org/TR/WCAG20/)
     - Heade praktikate järgimine (3p)
+
+    ####**Võtted:**
+    - 
 
  - ###**Etapp 4**
     - [(X)HTML kehtivus (2p)](https://courses.cs.ut.ee/2017/vl/spring/Main/Kehtivus)
