@@ -29,6 +29,8 @@ All ja üleval on tutvustavad ribad (logo, informatsioon, otsingud, keelevalik),
 ## Pealeht (pole sisse logitud):
 
 ![](http://i.imgur.com/4z1sBJ6.png)
+Antud juhul on tehtud kahe erineva postituse vahel erinevat värvi raamid, et neid saaks prototüübis paremini eristada.
+Lõppversioonis mingeid värvilisi raame ei tule!
 
 ***
 
