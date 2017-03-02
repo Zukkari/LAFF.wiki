@@ -4,15 +4,15 @@
 
 ## Põhimõte:
 
-LAFF on veebirakendus, mis luuakse osana ainest "Veebirakenduste loomine". LAFF on veebirakendust, mis aitab kaotatud asjade omanikel hõlpsasti leida neid, kuulutuste süsteem.
+LAFF on veebirakendus, mis luuakse osana ainest "Veebirakenduste loomine". LAFF on veebirakendus, milleks on kuulutuste süsteem, mis aitab omanikel leida oma kaotatud esemeid.
 
 ## Planeeritud funktsionaalsus: 
 
-* On võimalik üles panna kuulutuse kaotatud ese otsimise kohta ja leitud eseme kohta (tagid erinevad)
-* Kuulutuses on võimalik lisada pilti kaotatud asja kohta
+* On võimalik üles panna kuulutuse kaotatud eseme otsimise kohta ja leitud eseme kohta (eristatav tagide abil)
+* Kuulutuses on võimalik lisada pilt kaotatud esemest
 * Kuulutusel on kindlad tagid, mis aitavad kuulutust vajaduse korral üles leida
-* Kuulutuste otsimiseks on realiseeritud otsing tagide järgi
-* Selleks, et kuulutust üles panna on vaja sisse logida (kasutajatunnuse ja parooliga või gmaili või facebooki abil)
+* Kuulutuste otsimiseks on realiseeritud otsing
+* Selleks, et kuulutust üles panna on vaja sisse logida (kasutajatunnuse ja parooliga, Gmaili või Facebooki abil)
 * Kuulutusi/kuulutuste üleslaadijaid võib hinnata (redditi sarnane thumbs up/down nupp)
 
 ## Lisafunktsionaalsus (selle realiseerimisega tegeldakse vaid juhul, kui jääb aega üle):
