@@ -1,4 +1,4 @@
-# Last & Found Foundation
+# Lost & Found Foundation
 
 LAFF on veebirakendus, mis luuakse osana ainest "Veebirakenduste loomine". LAFF on veebirakendust, mis aitab kaotatud asjade omanikel hõlpsasti leida neid, kuulutuste süsteem.
 
