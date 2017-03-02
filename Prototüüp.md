@@ -1,4 +1,4 @@
-# Lost && Found Foundation - prototüüp
+# Lost & Found Foundation - prototüüp
 
 **NB! Antud prototüüp on loodud enne projekti tegemist ja veebirakenduse välimus ja teatud funktsioonid võivad muutuda arendamise käigus!**
 
