@@ -1,6 +1,6 @@
 - ##**Milliseid tehnoloogiaid ja kodeerimiskeeli on rühm otsustanud kasutada?**
 
- CodeIgniter-i raamistik:
+ Laravel-i raamistik:
  - PHP
  - XHTML5
  - CSS
