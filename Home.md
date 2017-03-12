@@ -29,9 +29,6 @@ LAFF on veebirakendus, mis luuakse osana ainest "Veebirakenduste loomine". LAFF 
 
 ####Võtted:
 * [Andmete salvestamine andmebaasi (1p)](https://courses.cs.ut.ee/2017/vl/spring/Main/Andmebaas)
-* [Andmebaasi andmete esitamine (1p)](https://courses.cs.ut.ee/2017/vl/spring/Main/Andmebaas)
-* [Agregeeritud andmete esitamine (1p)](https://courses.cs.ut.ee/2017/vl/spring/Main/Andmebaas)
-* [CDN failide test (1p)](https://courses.cs.ut.ee/2017/vl/spring/Main/CDN)
 * [Rakenduse ülesseadmine testkeskkonda (6p)](https://courses.cs.ut.ee/2017/vl/spring/Main/Testkeskkond)
 * Mitmekeelne kasutajaliides (3p)
 * Funktsionaalsus (1p)
