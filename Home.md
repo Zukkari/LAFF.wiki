@@ -32,3 +32,5 @@ LAFF on veebirakendus, mis luuakse osana ainest "Veebirakenduste loomine". LAFF 
 * [Rakenduse ülesseadmine testkeskkonda (6p)](https://courses.cs.ut.ee/2017/vl/spring/Main/Testkeskkond)
 * Mitmekeelne kasutajaliides (3p)
 * Funktsionaalsus (1p)
+
+## [3. etapp:](https://github.com/Volcania/LAFF/wiki/3.-etapp)
