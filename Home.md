@@ -27,7 +27,7 @@ LAFF on veebirakendus, mis luuakse osana ainest "Veebirakenduste loomine". LAFF 
 * [Vastavus WCAG 2.0 standardile (Tase AA) (1p)](http://www.w3.org/TR/WCAG20/)
 * Heade praktikate järgimine (3p)
 
-####Võtted:
+#### Võtted:
 * [Andmete salvestamine andmebaasi (1p)](https://courses.cs.ut.ee/2017/vl/spring/Main/Andmebaas)
 * [Rakenduse ülesseadmine testkeskkonda (6p)](https://courses.cs.ut.ee/2017/vl/spring/Main/Testkeskkond)
 * Mitmekeelne kasutajaliides (3p)
