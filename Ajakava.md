@@ -1,11 +1,11 @@
-##Planeeritav ajakava:
+## Planeeritav ajakava:
 
- - ###Etapp 1
+ - ### Etapp 1
     - [Projektiplaan (6p)](https://courses.cs.ut.ee/2017/vl/spring/Main/Projektiplaan)
     - [Prototüüp (3p)](https://courses.cs.ut.ee/2017/vl/spring/Main/Protot%c3%bc%c3%bcp)
     - [Rakenduse koodirepositooriumi üles seadmine (1p)](https://courses.cs.ut.ee/2017/vl/spring/Main/Koodirepositoorium)
 
- - ###Etapp 2
+ - ### Etapp 2
     - [(X)HTML kehtivus (2p)](https://courses.cs.ut.ee/2017/vl/spring/Main/Kehtivus)
     - Kujundus, sisu ja loogika on eraldatud (CSS, HTML, Javascript, server-side code, andmebaas) (2p)
     - [CSS kehtivus (2p)](https://courses.cs.ut.ee/2017/vl/spring/Main/Kehtivus)
@@ -14,7 +14,7 @@
     - [Vastavus WCAG 2.0 standardile (Tase AA) (1p)](http://www.w3.org/TR/WCAG20/)
     - Heade praktikate järgimine (3p)
 
-    ####Võtted:
+    #### Võtted:
      - [Andmete salvestamine andmebaasi (1p)](https://courses.cs.ut.ee/2017/vl/spring/Main/Andmebaas)
      - [Andmebaasi andmete esitamine (1p)](https://courses.cs.ut.ee/2017/vl/spring/Main/Andmebaas)
      - [Agregeeritud andmete esitamine (1p)](https://courses.cs.ut.ee/2017/vl/spring/Main/Andmebaas)
@@ -24,7 +24,7 @@
      - Funktsionaalsus (1p)
      - [Võrguühenduseta kasutatav vähemalt osa funktsionaalsust (3p)](https://courses.cs.ut.ee/2017/vl/spring/Main/Offline)
 
- - ###Etapp 3
+ - ### Etapp 3
     - [(X)HTML kehtivus (2p)](https://courses.cs.ut.ee/2017/vl/spring/Main/Kehtivus)
     - Kujundus, sisu ja loogika on eraldatud (CSS, HTML, Javascript, server-side code, andmebaas) (2p)
     - [CSS kehtivus (2p)](https://courses.cs.ut.ee/2017/vl/spring/Main/Kehtivus)
@@ -33,7 +33,7 @@
     - [Vastavus WCAG 2.0 standardile (Tase AA) (1p)](http://www.w3.org/TR/WCAG20/)
     - Heade praktikate järgimine (3p)
 
-    ####Võtted:
+    #### Võtted:
      - Autoriseerimine (st. ainult meldinutele kättesaadav funktsionaalsus ja sisu) (3p)
      - Meldimise (i.k. log in) järel näidatakse lehte, millele kasutaja soovis minna (st. millele viidati) (1p)
      - [Veebilehel sisu esitamine kaardil (3p)](https://courses.cs.ut.ee/2017/vl/spring/Main/VeebilehelSisuEsitamineKaardil)
@@ -41,7 +41,7 @@
      - [Autentimine (3p)](https://courses.cs.ut.ee/2017/vl/spring/Main/Autentimine)
      - Funktsionaalsus (2p)
 
- - ###Etapp 4
+ - ### Etapp 4
     - [(X)HTML kehtivus (2p)](https://courses.cs.ut.ee/2017/vl/spring/Main/Kehtivus)
     - Kujundus, sisu ja loogika on eraldatud (CSS, HTML, Javascript, server-side code, andmebaas) (2p)
     - [CSS kehtivus (2p)](https://courses.cs.ut.ee/2017/vl/spring/Main/Kehtivus)
@@ -50,7 +50,7 @@
     - [Vastavus WCAG 2.0 standardile (Tase AA) (1p)](http://www.w3.org/TR/WCAG20/)
     - Heade praktikate järgimine (3p)
 
-    ####Võtted:
+    #### Võtted:
      - Javascript-ga lehel muudatuste tegemine vastusena kasutaja tegevustele (1p)
      - [Leheosade hilisem laadimine (1p)](https://courses.cs.ut.ee/2017/vl/spring/Main/LeheosadeHilisemLaadimine)
      - interaktiivne ehk rakendusesisene abiinfo (1p)
@@ -61,7 +61,7 @@
      - Funktsionaalsus (1p)
 
 
- - ###Etapp 5
+ - ### Etapp 5
     - [(X)HTML kehtivus (2p)](https://courses.cs.ut.ee/2017/vl/spring/Main/Kehtivus)
     - Kujundus, sisu ja loogika on eraldatud (CSS, HTML, Javascript, server-side code, andmebaas) (2p)
     - [CSS kehtivus (2p)](https://courses.cs.ut.ee/2017/vl/spring/Main/Kehtivus)
@@ -70,12 +70,12 @@
     - [Vastavus WCAG 2.0 standardile (Tase AA) (1p)](http://www.w3.org/TR/WCAG20/)
     - Heade praktikate järgimine (3p)
 
-    ####Võtted:
+    #### Võtted:
      - [Päringute arvu ja mahu piiramine (6p)](https://courses.cs.ut.ee/2017/vl/spring/Main/Optimeerimine)
      - [Automaattestid (6p)](https://courses.cs.ut.ee/2017/vl/spring/Main/Testid)
      - Funktsionaalsus (1p)
 
- - ###Etapp 6
+ - ### Etapp 6
     - [(X)HTML kehtivus (2p)](https://courses.cs.ut.ee/2017/vl/spring/Main/Kehtivus)
     - Kujundus, sisu ja loogika on eraldatud (CSS, HTML, Javascript, server-side code, andmebaas) (2p)
     - [CSS kehtivus (2p)](https://courses.cs.ut.ee/2017/vl/spring/Main/Kehtivus)
@@ -84,10 +84,10 @@
     - [Vastavus WCAG 2.0 standardile (Tase AA) (1p)](http://www.w3.org/TR/WCAG20/)
     - Heade praktikate järgimine (3p)
 
-    ####Võtted:
+    #### Võtted:
      - [Jõudlusestid (6p)](https://courses.cs.ut.ee/2017/vl/spring/Main/Testid)
 
- - ###Etapp 7
+ - ### Etapp 7
     - [(X)HTML kehtivus (2p)](https://courses.cs.ut.ee/2017/vl/spring/Main/Kehtivus)
     - Kujundus, sisu ja loogika on eraldatud (CSS, HTML, Javascript, server-side code, andmebaas) (2p)
     - [CSS kehtivus (2p)](https://courses.cs.ut.ee/2017/vl/spring/Main/Kehtivus)
