@@ -34,3 +34,24 @@ LAFF on veebirakendus, mis luuakse osana ainest "Veebirakenduste loomine". LAFF 
 * Funktsionaalsus (1p)
 
 ## [3. etapp:](https://github.com/Volcania/LAFF/wiki/3.-etapp)
+* [(X)HTML kehtivus (2p)](https://courses.cs.ut.ee/2017/vl/spring/Main/Kehtivus)
+* Kujundus, sisu ja loogika on eraldatud (CSS, HTML, Javascript, server-side code, andmebaas) (2p)
+* [CSS kehtivus (2p)](https://courses.cs.ut.ee/2017/vl/spring/Main/Kehtivus)
+* Veebilehitsejate tugi (1p)
+* Aknasuuruste tugi (1p)
+* [Vastavus WCAG 2.0 standardile (Tase AA) (1p)](http://www.w3.org/TR/WCAG20/)
+* Heade praktikate järgimine (3p)
+
+#### Võtted:
+* [Andmebaasi andmete esitamine (1p)](https://courses.cs.ut.ee/2017/vl/spring/Main/Andmebaas)
+* [Agregeeritud andmete esitamine (1p)](https://courses.cs.ut.ee/2017/vl/spring/Main/Andmebaas)
+* Autoriseerimine (st. ainult meldinutele kättesaadav funktsionaalsus ja sisu) (3p)
+* Meldimise (i.k. log in) järel näidatakse lehte, millele kasutaja soovis minna (st. millele viidati) (1p)
+* [Veebilehel sisu esitamine kaardil (3p)](https://courses.cs.ut.ee/2017/vl/spring/Main/VeebilehelSisuEsitamineKaardil)
+* [Andmete surumine (3p)](https://courses.cs.ut.ee/2017/vl/spring/Main/AndmeteSurumine)
+* [Autentimine (3p)](https://courses.cs.ut.ee/2017/vl/spring/Main/Autentimine)
+* [CDN failide test (1p)](https://courses.cs.ut.ee/2017/vl/spring/Main/CDN)
+* [Leheosade hilisem laadimine (1p)](https://courses.cs.ut.ee/2017/vl/spring/Main/LeheosadeHilisemLaadimine)
+* AJAX kasutamine
+* Interaktiivne ehk rakendusesisene abiinfo
+* Funktsionaalsus (2p)
