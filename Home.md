@@ -54,4 +54,5 @@ LAFF on veebirakendus, mis luuakse osana ainest "Veebirakenduste loomine". LAFF 
 * [Leheosade hilisem laadimine (1p)](https://courses.cs.ut.ee/2017/vl/spring/Main/LeheosadeHilisemLaadimine)
 * AJAX kasutamine
 * Interaktiivne ehk rakendusesisene abiinfo
+* XML-põhiste keelte kooskasutus (HTML laiendamine teiste keeltega kasutades nimeruume elementide, töötlusjuhiste ja atribuutide eristamiseks) (3p)
 * Funktsionaalsus (2p)
