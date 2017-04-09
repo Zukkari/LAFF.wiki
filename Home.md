@@ -56,3 +56,21 @@ LAFF on veebirakendus, mis luuakse osana ainest "Veebirakenduste loomine". LAFF 
 * Interaktiivne ehk rakendusesisene abiinfo
 * XML-põhiste keelte kooskasutus (HTML laiendamine teiste keeltega kasutades nimeruume elementide, töötlusjuhiste ja atribuutide eristamiseks) (3p)
 * Funktsionaalsus (2p)
+
+
+
+## [4. etapp:](https://github.com/Volcania/LAFF/wiki/4.-etapp)
+* [(X)HTML kehtivus (2p)](https://courses.cs.ut.ee/2017/vl/spring/Main/Kehtivus)
+* Kujundus, sisu ja loogika on eraldatud (CSS, HTML, Javascript, server-side code, andmebaas) (2p)
+* [CSS kehtivus (2p)](https://courses.cs.ut.ee/2017/vl/spring/Main/Kehtivus)
+* Veebilehitsejate tugi (1p)
+* Aknasuuruste tugi (1p)
+* [Vastavus WCAG 2.0 standardile (Tase AA) (1p)](http://www.w3.org/TR/WCAG20/)
+* Heade praktikate järgimine (3p)
+
+#### Võtted:
+**NB! Täpsem kirjeldus on saadaval 4. etapp wiki lehel!**
+* [Andmete surumine (3p)](https://courses.cs.ut.ee/2017/vl/spring/Main/AndmeteSurumine) - võte 2.1
+* [Pangalingi kasutamine (3p)](https://courses.cs.ut.ee/2017/vl/spring/Main/PangalingiKasutamine) - võte 2.2
+* [Autentimine (ID-kaart) (6p)](https://courses.cs.ut.ee/2017/vl/spring/Main/Autentimine) - võte 3.1
+* Funktsionaalsus 
