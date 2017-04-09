@@ -73,4 +73,4 @@ LAFF on veebirakendus, mis luuakse osana ainest "Veebirakenduste loomine". LAFF 
 * [Andmete surumine (3p)](https://courses.cs.ut.ee/2017/vl/spring/Main/AndmeteSurumine) - võte 2.1
 * [Pangalingi kasutamine (3p)](https://courses.cs.ut.ee/2017/vl/spring/Main/PangalingiKasutamine) - võte 2.2
 * [Autentimine (ID-kaart) (6p)](https://courses.cs.ut.ee/2017/vl/spring/Main/Autentimine) - võte 3.1
-* Funktsionaalsus 
+* Funktsionaalsus (1p)
