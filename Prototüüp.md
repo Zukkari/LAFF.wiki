@@ -8,7 +8,7 @@ LAFF on veebirakendus, mis luuakse osana ainest "Veebirakenduste loomine". LAFF 
 
 ## Planeeritud funktsionaalsus: 
 
-* On võimalik üles panna kuulutuse kaotatud eseme otsimise kohta ja leitud eseme kohta (eristatav tagide abil)
+* On võimalik üles panna kuulutuse kaotatud eseme otsimise kohta ja leitud eseme kohta (eristatav tagide abil)  **UPDATE: Kuna prototüübi loomisel, ei teadnud, kuidas realiseerida otsingut, mõtlesime teha tagide abil, aga tegelikult pole see otstarbekas ja see asendadatakse otsinguga pealkirja alusel, tagide süsteem jääb parema postituse sisu mõistmiseks alles!**
 * Kuulutuses on võimalik lisada pilt kaotatud esemest
 * Kuulutusel on kindlad tagid, mis aitavad kuulutust vajaduse korral üles leida
 * Kuulutuste otsimiseks on realiseeritud otsing
