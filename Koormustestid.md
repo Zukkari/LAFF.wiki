@@ -7,7 +7,7 @@ Kuna enamus optimeerimisest tehti enne, kui jõudlusteste, on vähe informatsioo
 
 
 ## Testplaan
-** Allpoololev on testitud juba optimeeritud rakenduse peal **
+**Allpoololev on testitud juba optimeeritud rakenduse peal**
 
 Kuna Online stress test on tasuline resurss, teeme enda põhilisi stress teste kasutades JMeter 3.2 tarkvara.
 
@@ -56,7 +56,7 @@ See aitab meil pääseda läbi serveri token kaitses. Igal sisselogimisel peab k
 #### Constant Throughput Timer - Taimer, mis määrab, mitu tegevust tehakse minutis ühe kasutaja (threadi) poolt. Meie juhul peab tegevus toimuma kord 10 sekundi jooksul ehk minutis 6 tegevust. 
 
 ### Tulemused pärast optimeerimist
-** Ülevaatlikumate tulemuste saamiseks jooksutati teste erinevalt **
+**Ülevaatlikumate tulemuste saamiseks jooksutati teste erinevalt**
 
 Märgitud on testi alguse kellaeg, kuna serveri kiirus sõltub kõvasti kellaajast ja sellest, kui koormatud see on
 
