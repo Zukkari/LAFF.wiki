@@ -60,7 +60,7 @@ See aitab meil pääseda läbi serveri token kaitses. Igal sisselogimisel peab k
 
 Märgitud on testi alguse kellaeg, kuna serveri kiirus sõltub kõvasti kellaajast ja sellest, kui koormatud see on
 
-#### Case 1: 20 kasutajat, ilma taimerita, iga kasutaja kordab kõiki tegevusi (v.a logimine) 100 korda
+#### Case 1: 20 kasutajat, ilma taimerita, iga kasutaja kordab kõiki tegevusi (v.a logimine) 100 korda - 05.05.2017 16.46
 ![](http://i.imgur.com/JJ9h9EG.png)
 Nagu näha keskmine aeg ja maksimaalne aeg võrreldes esimese testiga on märkimisväärselt paranenud. Eriti postituse lehekülje laadimine. Keskmiselt 194 ms jooksul. Märkimisväärne võit võrreldes optimiseerimiseelsete tulemustega.
 
@@ -73,7 +73,7 @@ Antud testi sümboliseeriv graafik, intervalliks on võetud 5000 ms
 Antud test on loodud selleks, et võrrelda täpselt samadel tingimustel (v.a kellaeg) postituse lehekülje laadimist kõige esimese testiga (optimeerimiseelne).
 
 ![](http://i.imgur.com/8rn3K6k.png)
-Testi kujutav graafik 
+Testi kujutav graafik, intervall 100 ms
 
 Nagu näha tulemused on sarnased Case 1'ga
 
