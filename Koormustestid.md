@@ -77,6 +77,24 @@ Testi kujutav graafik, intervall 100 ms
 
 Nagu näha tulemused on sarnased Case 1'ga
 
-#### Case 3: 20 kasutajat koos taimegia (intervall 10 sekundit iga tegevuse vahel) 20 kordusega - 
+#### Case 3: 20 kasutajat koos taimegia (intervall 10 sekundit iga tegevuse vahel) 20 kordusega - algus 05.05.2017 17.33,  lõpp 05.05.2017 18.09
+![](http://i.imgur.com/VEpUkMP.png)
+Nagu näha, antud testi puhul näitab veebirakendus palju halvemaid tulemusi, kui teiste puhul. Võimalik, et see on seotud pika intervalliga (peaaegu 37 minutit), mille jooksul test tehti
+
+![](http://i.imgur.com/syRX4kw.png)
+Eriti pakuvad huvi profiili lehele (punakas-pruun) ja postituste lehe laadimine (lilla). Üldiselt püsivad nad enamuse ajast stabiilselt sõltumata koormusest, aga vahepeal hüppavad järsku mõneks minutiks. Keeruline on öelda, millest selline "hüpe" tingitud on. Võimalik, et koormusega ülikooli serveris.
+
+### Online koormus test 100 kasutajaga 5 minuti jooksul - testitakse postituste lehekülge
+Laadimise aeg ei sõltu eriti kasutajate arvust ja on keskmiselt 600-750 ms nagu ka Case 3 näitas
+Kasutajate arvu ja lehekülje laadimisaja graafik 
+![](http://i.imgur.com/ZJ2CoL9.png)
+![](http://i.imgur.com/UbiLlQx.png)
+
+
+
+
+
+
+
 
 
