@@ -1,6 +1,6 @@
 # Koormustestid
 ## Lost & Found Foundation'i tulemused enne optimeerimist
-![](http://imgur.com/SqBhJbqhttp://imgur.com/SqBhJbq)
+![](http://i.imgur.com/SqBhJbq.png)
 
 Antud test oli tehtud kasutades [Online stress testi]( http://loadimpact.com/)
 * Testiti 50 virtuaalkasutajaga. 
