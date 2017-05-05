@@ -11,6 +11,7 @@
 - Lisasine failidele ka 'EXPIRE' headerid, et staatilisi faile korduvalt ei laetaks
 - Optimeerisime pilte (surusime kokku)
 - Failide saatmiseks kasutatakse nüüd ka g-zip failide suuruse vähendamiseks.
+- Päringute arvu vähendamiseks: kasutaja hääled (nii upvote kui downvote) laetakse nüüd ühe korraga, postituste reiting on eellaetud (endiselt iga postituse kohta tehti päring), longpollingut veidi modifitseeritud, et see kiiremini laeks
 
 # Mida me ei saa teha:
 - Minimeerida HTML - php kasutamise tõttu (selle asemel kasutame serveril g-zip)
