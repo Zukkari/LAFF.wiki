@@ -1,16 +1,9 @@
 # Koormustestid
 ## Lost & Found Foundation'i tulemused enne optimeerimist
-![](http://i.imgur.com/SqBhJbq.png)
-
-Antud test oli tehtud kasutades [Online stress testi]( http://loadimpact.com/)
-* Testiti 50 virtuaalkasutajaga. 
-* Nagu näha serveri vastuse aeg kasutajate suurenedes suhteliselt ei muutunud.
-* Saadetud andmete maht 50 kasutaja peale on alla 3 MB, seega antud aspekt optimiseerimist ei vaja.
-* Aspekt, mis vajab parandamist, on päringute arv, mida optimiseerimise käigus vähendatakse
 Enne optimeerimist peamist probleemi valmistas kindlasti postitus lehekülg, mis endas sisaldabki enamuse veebirakenduse sisust. 
 Kuna enamus optimeerimisest tehti enne, kui jõudlusteste, on vähe informatsiooni, kuidas veebirakendus talus suuremaid pingeid enne. 
 ![](http://i.imgur.com/2bTavSR.png)
-Ülevalpool asuv pilt kujutab ette Jmeter'i abil 20 virtuaalse kasutajaga ühekordsel läbimisel postituste lehekülje ja mõndade alamlehekülgede läbimist. Nagu näha laadis postituste lehekülg väga aeglaselt, maksimaalselt peaaegu 7 sekundit ja keskmiselt üle 3 sekundi. Ülikooli serveri suure koormatuse tõttu oli vahepeal sarnase testi maksimaalne näitaja üle 8 sekundi (paraku pole säilinud ekraanitõmmist sellest).
+Ülevalpool asuv pilt kujutab ette Jmeter'i abil 20 virtuaalse kasutajaga ühekordsel läbimisel postituste lehekülge ja mõndasid alamlehekülgi. Nagu näha laadis postituste lehekülg väga aeglaselt, maksimaalselt peaaegu 7 sekundit ja keskmiselt üle 3 sekundi. Ülikooli serveri suure koormatuse tõttu oli vahepeal sarnase testi maksimaalne näitaja üle 8 sekundi (paraku pole säilinud ekraanitõmmist sellest).
 
 
 ## Testplaan
