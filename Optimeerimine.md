@@ -8,7 +8,7 @@
 # Võtted kasutatud optimeerimiseks:
 - Javascripti minimeerimine
 - CSS minimeerimine
-- Lisasine failideele ka 'EXPIRE' headerid, et staatilisi faile korduvalt ei laetaks
+- Lisasine failidele ka 'EXPIRE' headerid, et staatilisi faile korduvalt ei laetaks
 - Optimeerisime pilte (surusime kokku)
 - Failide saatmiseks kasutatakse nüüd ka g-zip failide suuruse vähendamiseks.
 
