@@ -79,7 +79,7 @@ Nagu näha tulemused on sarnased Case 1'ga
 
 #### Case 3: 20 kasutajat koos taimegia (intervall 10 sekundit iga tegevuse vahel) 20 kordusega - algus 05.05.2017 17.33,  lõpp 05.05.2017 18.09
 ![](http://i.imgur.com/VEpUkMP.png)
-Nagu näha, antud testi puhul näitab veebirakendus palju halvemaid tulemusi, kui teiste puhul. Võimalik, et see on seotud pika intervalliga (peaaegu 37 minutit), mille jooksul test tehti
+Nagu näha, antud testi puhul näitab veebirakendus palju halvemaid tulemusi, kui teiste puhul. Võimalik, et see on seotud pika intervalliga (peaaegu 37 minutit), mille jooksul test tehti. Neid tulemusi võiks pidada kõige lähedamateks reaalsele olukorrale, kuna koormus veebirakendusele on pidev ja pikaajaline ning see kujutab endast olukorda, kuidas reaalselt veebirakendus koormust hakkab taluma.
 
 ![](http://i.imgur.com/syRX4kw.png)
 Eriti pakuvad huvi profiili lehele (punakas-pruun) ja postituste lehe laadimine (lilla). Üldiselt püsivad nad enamuse ajast stabiilselt sõltumata koormusest, aga vahepeal hüppavad järsku mõneks minutiks. Keeruline on öelda, millest selline "hüpe" tingitud on. Võimalik, et koormusega ülikooli serveris.
