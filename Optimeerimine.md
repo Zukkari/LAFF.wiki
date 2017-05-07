@@ -17,6 +17,7 @@
 - Minimeerida HTML - php kasutamise tõttu (selle asemel kasutame serveril g-zip)
 - Laadida javascripti siis, kui leht on laaditud. See on tehtav mõnede scriptide puhul, kuid teised nõuavad laadimist siis kui leht laeb, kuna neid käivitatakse lehe laadimise ajal.
 - Laadida css lehe laadimise lõpus, kuna siis hakkab lehe sisu hüppama, mida ei tohiks juhtuda.
+- Mõnel teisel lehel on ka piltide optimeerimine - tegime seda ja selle käigus piltide suurused tegelikult tõusid veelgi, seega võte ei omanud mingit mõtet
 
 Viimast proovisime erinevalt parandada, preloud justkui lahendas meie probleemi ja mõni leht sai isegi 100%
 ![](http://i.imgur.com/FzWozhH.png)
