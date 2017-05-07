@@ -86,3 +86,20 @@ LAFF on veebirakendus, mis luuakse osana ainest "Veebirakenduste loomine". LAFF 
 
 #### Võtted:
 * Ajax bookmarks - võte 1.7
+
+
+## [6. etapp:](https://github.com/Volcania/LAFF/wiki/6.-etapp)
+**Sisulised muudatused nähtavad eraldi wiki lehel**
+* [(X)HTML kehtivus (2p)](https://courses.cs.ut.ee/2017/vl/spring/Main/Kehtivus)
+* Kujundus, sisu ja loogika on eraldatud (CSS, HTML, Javascript, server-side code, andmebaas) (2p)
+* [CSS kehtivus (2p)](https://courses.cs.ut.ee/2017/vl/spring/Main/Kehtivus)
+* Veebilehitsejate tugi (1p)
+* Aknasuuruste tugi (1p)
+* [Vastavus WCAG 2.0 standardile (Tase AA) (1p)](http://www.w3.org/TR/WCAG20/)
+* Heade praktikate järgimine (3p)
+
+#### Võtted:
+* Optimeerimine - võte 3.2
+* Automaattestid - võte 3.3
+* Jõudlustestid - võte 3.4
+
